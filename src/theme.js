@@ -1,0 +1,40 @@
+export const themes = {
+  light: {
+    mode: "light",
+    accent: "#0f766e",
+    accentDark: "#115e59",
+    background: "#eef6f4",
+    border: "#dbe7e4",
+    card: "#ffffff",
+    danger: "#b91c1c",
+    dangerSoft: "#fff1f2",
+    icon: "#475569",
+    input: "#f8fafc",
+    muted: "#64748b",
+    pill: "#ecfdf5",
+    pillBorder: "#99f6e4",
+    pressed: "#f1f5f9",
+    text: "#0f172a",
+    textSoft: "#1e293b",
+    white: "#ffffff"
+  },
+  dark: {
+    mode: "dark",
+    accent: "#2dd4bf",
+    accentDark: "#14b8a6",
+    background: "#101817",
+    border: "#2c3d3a",
+    card: "#182422",
+    danger: "#f87171",
+    dangerSoft: "#3b1f24",
+    icon: "#a7b7b3",
+    input: "#111c1a",
+    muted: "#9fb0ac",
+    pill: "#103d38",
+    pillBorder: "#1f766c",
+    pressed: "#223330",
+    text: "#f8fafc",
+    textSoft: "#dbe7e4",
+    white: "#ffffff"
+  }
+};
